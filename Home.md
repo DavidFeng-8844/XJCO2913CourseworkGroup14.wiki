@@ -1,6 +1,6 @@
 # Project Wiki
 
-Welcome to the Wiki for our school software development project. This page contains detailed information about our project plan, timeline, and resources for each team role.
+Welcome to the Wiki for our XJCO2913 software development project. This page contains detailed information about our project plan, timeline, and resources for each team role.
 
 ## Project Timeline
 
