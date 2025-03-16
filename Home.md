@@ -4,35 +4,35 @@ Welcome to the Wiki for our XJCO2913 software development project. This page con
 
 ## Project Timeline
 
-### Week 1-2: Learning and Setup
+### Learning and Setup
 - All team members: Study assigned technologies and tools
 - Scrum Master: Set up Kanban board and define initial workflow
 - Front-end & Back-end: Set up development environments
 - Test Engineer: Research and propose testing frameworks
 - Documentation Specialist: Create templates for various documentation needs
 
-### Week 3-4: Sprint 1, Initial Design and Planning
+### Sprint 1:Initial Design and Planning
 - Team: Collaborate on system architecture and design
 - Front-end: Create wireframes and component structure
 - Back-end: Design database schema and API endpoints
 - Test Engineer: Develop test plan and initial test cases
 - Documentation Specialist: Start creating system documentation
 
-### Week 5-8: Sprint 2, Development Phase
+### Sprint 2: Development Phase
 - Front-end: Implement UI components and integrate with API
 - Back-end: Develop API endpoints and integrate with database
 - Test Engineer: Write and execute unit tests, begin integration tests
 - Documentation Specialist: Write user manuals and update technical documentation
 - Scrum Master: Facilitate daily stand-ups and manage Kanban board
 
-### Week 9-10: Sprint 3 Integration and Testing
+### Sprint 3: Integration and Testing
 - Team: Integrate front-end and back-end components
 - Test Engineer: Conduct thorough integration testing
 - Front-end & Back-end: Bug fixing and optimization
 - Documentation Specialist: Finalize all documentation
 - Scrum Master: Manage bug tracking and resolution
 
-### Week 11-12: Sprint 4 Final Testing and Presentation Prep
+### Sprint 4: Final Testing and Presentation Prep
 - Team: Conduct user acceptance testing
 - Test Engineer: Perform final round of tests and create test report
 - Front-end & Back-end: Final optimizations and bug fixes
